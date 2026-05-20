@@ -1,0 +1,17 @@
+{
+  "name": "wallet-watch-ts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Poll a stub JSON-RPC endpoint and log address balance deltas.",
+  "author": "Tiago Ferreira",
+  "license": "MIT",
+  "bin": {
+    "wwatch": "./src/cli.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "check": "node --experimental-strip-types --check src/cli.ts && node --experimental-strip-types --check src/rpc.ts && node --experimental-strip-types --check src/watch.ts"
+  }
+}
